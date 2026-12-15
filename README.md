@@ -75,3 +75,4 @@ The pedal release and half-pedal sample layers were retuned, and the truncation 
 Toontrack and EZkeys are trademarks of Toontrack Music AB. Grand Piano EZX is an expansion library for EZkeys and requires the EZkeys engine. Windows is a trademark of Microsoft Corporation. Version numbers and dates in this page reflect release notes as published, and features may vary between editions.
 
 <!-- m:3d677a75ef -->
+
